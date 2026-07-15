@@ -4,7 +4,7 @@ Base de datos relacional para gestionar préstamos de libros, con control de dis
 usuarios y categorías.
 
 ## Diagrama ER
-![Diagrama ER](docs/diagrama-er.png)
+![Diagrama ER](docs/libreria.png)
 
 ## Decisiones de diseño
 - Se normalizó hasta 3FN: la relación Libro-Categoría se separó en tabla intermedia
